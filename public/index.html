@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Shortlist • Job search</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <strong>◩ &nbsp; Shortlist</strong
+    ><small>Personal workspace &nbsp; / &nbsp; Stored locally</small>
+  </header>
+  <nav>
+    <h1>Application board</h1>
+    <button class="primary" id="add">＋ New application</button>
+  </nav>
+  <aside id="summary"></aside>
+  <nav>
+    <input
+      id="query"
+      aria-label="Search"
+      placeholder="Search roles or companies"
+    /><small>Open a card to edit its details</small>
+  </nav>
+  <main></main>
+  <footer>
+    <button id="export">Export JSON</button
+    ><button id="clear">Clear board</button>
+  </footer>
+  <dialog>
+    <form>
+      <header>
+        <strong>Application details</strong
+        ><button type="button" id="close">Close</button>
+      </header>
+      <label
+        >Company<input name="company" required pattern=".*\S.*" maxlength="70"
+      /></label>
+      <label
+        >Role<input name="role" required pattern=".*\S.*" maxlength="90"
+      /></label>
+      <label>Stage<select name="stage"></select></label>
+      <label
+        >Interview (local time)<input type="datetime-local" name="interview"
+      /></label>
+      <label>Follow up on<input type="date" name="due" /></label>
+      <label
+        >CV version<input name="cv" placeholder="e.g. Java v2" maxlength="60"
+      /></label>
+      <label
+        >CV snapshot or notes<textarea
+          name="notes"
+          rows="4"
+          maxlength="16000"
+        ></textarea>
+      </label>
+      <small id="history"></small
+      ><button class="primary">Save application</button
+      ><button type="button" id="remove">Delete</button>
+    </form>
+  </dialog>
+  <script type="module" src="app.mjs"></script>
+</html>
